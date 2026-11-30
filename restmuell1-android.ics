@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Ing. Fineas Suteu//Muellabfuhrtermine//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Müllabfuhrtermine 2027 (Restmüll 1)
-NAME:Müllabfuhrtermine 2027 (Restmüll 1)
+X-WR-CALNAME:Müllabfuhrtermine 2027 Wi-Mu (Restmüll 1)
+NAME:Müllabfuhrtermine 2027 Wi-Mu (Restmüll 1)
 X-WR-CALDESC:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Prob
  lemen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 54
  1 7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktioni
@@ -41,7 +41,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d0bc6ed355f9a1d81830@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -59,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:300af09869ba1ee4f75d@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f4e517291408429cc0f2@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -95,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:86953b420a268becfd90@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -113,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c0f84175fafb6255e32d@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -131,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38ebf2ec3707c688ff73@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -149,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fcae76be50e5230b0de0@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -167,7 +167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c229b27c31543a786979@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -185,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9bca4b004bb8cc081646@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -203,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b1be1efd0008af208f3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -221,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8908c6776fcc195d8c30@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -239,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c177d6c4f2db8019c8e3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -257,7 +257,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be3df0410bf413839be8@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -275,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3be52ed940e793eb93a0@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -293,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6886617807a1f3f6a438@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -311,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:09dec212157148b637f0@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -329,7 +329,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fd5aa7ce89e6b72a2f89@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -347,7 +347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2f5e0dc3724c5f35faea@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -365,7 +365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f69d20e0c98478844a2d@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -383,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4f171f84dd8074e8ce91@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -401,7 +401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:85a056381ee73b608832@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -419,7 +419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e428a27a883857e51255@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -437,7 +437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:09ff759e4275ad6a37cf@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Problemstoffsammlung Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -455,7 +455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b67d161698f84fc74122@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Problemstoffsammlung FF Haus Muthmannsdorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -473,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef1d36cca27f2e72d392@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -491,7 +491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6aed6eedbfffd58ec82d@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -509,7 +509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:195fa70c7a7422eedbc9@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -527,7 +527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:517690344a184f6bb7e3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -545,7 +545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:443f2fbae4c51c221c85@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -563,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:66567e64d411cf47b85f@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -581,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f9752b8f4534e2a2cf3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -599,7 +599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:06fb9711069a66c758f2@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -617,7 +617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:247a45c91fda0d0b44b3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -635,7 +635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6db5eab838419e24fe49@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -653,7 +653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef2fcc32a132c5ecc5b2@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -671,7 +671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:788dd443b78d9ee8b119@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -689,7 +689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bc4351e46a75d84a33d3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -707,7 +707,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d01bb41b709b086a616e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -725,7 +725,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe278280f8d914f4e8fe@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -743,7 +743,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d8f095ce472a7bf8d4ee@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -761,7 +761,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1cf3130460c6cf5275a5@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -779,7 +779,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d829ddc20686e2152d27@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -797,7 +797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:923c7c4ebb454fb872e7@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -815,7 +815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9d38ecabaa3f78d8afc@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -833,7 +833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ab6ae2596fda02425fe@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -851,7 +851,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1be8d0f2fce9e5c8ed84@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -869,7 +869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:932df062397d7395a673@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -887,7 +887,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:46da5db4948e53b1e240@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -905,7 +905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4633af5a971f3d0fb31b@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -923,7 +923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01a86cd3f2b4de6d2e0c@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -941,7 +941,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:951887f50563e089501b@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -959,7 +959,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d8243a9f863c3b526a3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -977,7 +977,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:130434324a745e0d6b31@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -995,7 +995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cac96b8e575f70d1d79e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1013,7 +1013,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8fe8522d6eb054393191@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1031,7 +1031,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:60e5fdd90d933113826e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1049,7 +1049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6703803a326e48195b36@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1067,7 +1067,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:623752cc6eaccd0872a5@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1085,7 +1085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:670e051453f46d3704ab@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1103,7 +1103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:677899e6c16592350ab8@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1121,7 +1121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:546ee2ae7c9750751db3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1139,7 +1139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbbe18f40f0ae323b0f@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1157,7 +1157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d52eb48279ef3b40028@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1175,7 +1175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:83b8d9765fb75299a3e9@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1193,7 +1193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd3f94d793465c058967@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1211,7 +1211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5323168c2da37b95f88e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1229,7 +1229,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2239f6453468ce8b4655@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1247,7 +1247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e17b16d992d579cae70a@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1265,7 +1265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dbb3bae0c5c220ab2cc7@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1283,7 +1283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:31866f3acbbbd1ee3969@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1301,7 +1301,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a63c64aea88b3993cbfc@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1319,7 +1319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc92797b103c7c93abe0@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1337,7 +1337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7509c0b2dfbbbdca6b4@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1355,7 +1355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e83f878b6499caae438@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1373,7 +1373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9c90a907d2ff2be6b177@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1391,7 +1391,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b14d5f5d13b5cb6e9a2@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1409,7 +1409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4025a35e41889517914f@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1427,7 +1427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:71238d990df68215d6fb@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1445,7 +1445,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21a085e6862032e79ca0@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1463,7 +1463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b76686fafbffccfe3276@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1481,7 +1481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec1f4d1b51bcbf0d8777@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1499,7 +1499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d4696eab6ade523876a7@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1517,7 +1517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f84b33e72720891d475b@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1535,7 +1535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:799bbe3394702c9c8a64@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1553,7 +1553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5cfed56824e518ec72b4@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1571,7 +1571,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91fd79d4e76bb8a895be@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1589,7 +1589,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b8eb59ce0f8c5d4bc43@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1607,7 +1607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9c63ec375a96a1fc7ada@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1625,7 +1625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5cdb8dfc16fe8b30e065@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1643,7 +1643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bc219c811165ca47bfce@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1661,7 +1661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20737eee4e31fb3a3bad@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1679,7 +1679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d7141f44e8cf90b523cd@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1697,7 +1697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:188abe8c01cbb364cc03@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1715,7 +1715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:14f317235cbcdb18173e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1733,7 +1733,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a02d72e7e39a1f808c1@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1751,7 +1751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f020fb0fddd8d7d0aed6@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1769,7 +1769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bc7f675225b04530ca9f@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1787,7 +1787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4a7bedba687144bdf4a@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1805,7 +1805,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:568689d6462093eb60f6@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1823,7 +1823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9007a56302e1ed92518a@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1841,7 +1841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:089a5c67398d9a3deeec@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1859,7 +1859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d2c64b6af700658f6fa2@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1877,7 +1877,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c0f882681f1a37e9d324@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1895,7 +1895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:369a7f0c41089fd38aa7@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1913,7 +1913,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a7e33453f7e0832c1ca@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1931,7 +1931,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a3c7be588311491e0c1@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1949,7 +1949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a7bc638eded8f1cdc562@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1967,7 +1967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:16ad2e15fa7e47b98734@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -1985,7 +1985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:815e6912dc8f96327801@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2003,7 +2003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ded604ea64f9dc3de73@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2021,7 +2021,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e327dd835f8394e180b2@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2039,7 +2039,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6d4db2f2ab44945fa868@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2057,7 +2057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5cc75529541eccc401f7@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2075,7 +2075,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:26a5045901f3d4eb142e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2093,7 +2093,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:45efea5710a0f21f9773@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2111,7 +2111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9dc43584f6328c033c1a@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2129,7 +2129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1993ec2e0d54d22d84@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2147,7 +2147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5941d57a39664010065@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2165,7 +2165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:28eb7dbab0f8fe796cb2@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2183,7 +2183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d9416b62a5871d15cc5e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2201,7 +2201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9bd248963820df47eda@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2219,7 +2219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9afa4f409f7fe12d9859@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Problemstoffsammlung Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2237,7 +2237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf14842803490e25b0bb@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Problemstoffsammlung FF Haus Muthmannsdorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2255,7 +2255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be7658e9f82a1f085ef3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2273,7 +2273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4cbd4bf6153bfd3e4ef3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2291,7 +2291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:59e00d21cc2097ebdd42@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2309,7 +2309,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70b036253fa7796b683b@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2327,7 +2327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb13a0225dae9b91154@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2345,7 +2345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5b66b3e8f953c07ad434@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2363,7 +2363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d698fb4f80bdeb033b9@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2381,7 +2381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4de996e1ad4399c33f6@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2399,7 +2399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:139f293c4f97f61efeaf@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2417,7 +2417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e2346359e3b6c334adeb@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2435,7 +2435,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:557133e8fdc9d14e36a3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2453,7 +2453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2ff0a55b379f303619a@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2471,7 +2471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e9819e1553b2eac895a@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2489,7 +2489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:971d95a7db419174d3b9@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2507,7 +2507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ceb9a8f0b360c72b943e@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2525,7 +2525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9e8f35aecd865726b6cb@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Strauchschnitt/ Bauhof Winzendorf
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2543,7 +2543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:69bbe3e904fc757924e3@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2561,7 +2561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c275a4edaac99d35e936@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Restmüll Rayon 1
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2579,7 +2579,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9aa9b12dfeb98d6a585d@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Altpapier
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2597,7 +2597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:455ba653ab557329c832@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2615,7 +2615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:df0f4cfb49becc24ddb9@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Biomüll Rayon 1 und 2
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
@@ -2633,7 +2633,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8cd46ce06ea5967cf7d@muellabfuhrtermine
-DTSTAMP:20261130T171630Z
+DTSTAMP:20261130T173635Z
 SUMMARY:Gelber Sack
 DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
  emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
