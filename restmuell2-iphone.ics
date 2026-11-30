@@ -1,0 +1,2356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ing. Fineas Suteu//Muellabfuhrtermine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Müllabfuhrtermine 2027 (Restmüll 2)
+NAME:Müllabfuhrtermine 2027 (Restmüll 2)
+X-WR-CALDESC:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Prob
+ lemen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 54
+ 1 7290\n\nQuelle: Müllkalender der Marktgemeinde Winzendorf-Muthmannsdorf
+  (Stand 30.11.2026). Angaben ohne Gewähr.
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nQuelle: Müllkalender der Marktgemeinde Winzendorf-Muthmannsdorf 
+ (Stand 30.11.2026). Angaben ohne Gewähr.
+X-WR-TIMEZONE:Europe/Vienna
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:94d8b9492d9d9589a713@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddadfefe8f1e42659617@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dfb39bc92b57449fb82d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:12fbea2cd715be40c495@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb30d019b896a18edea@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0372ecc41de8ede51b8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:24e1532cf22d3bc2d747@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8b1c7b01fca05590f85d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1130612ec79f912ec263@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:200c553037ddd1e29aa9@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ebfdca6ed6255560037@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9759381f8a3f17a7246@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baff428ed6703a5a3416@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa1dc1f9aa3ef0c6b38@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270308T170000
+DTEND;TZID=Europe/Vienna:20270308T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86360b999f81569b94e8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:528d3f0e670624f51307@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e32adbcf1edb26ae502c@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:48b32ed0944ce0f60f99@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270311T143000
+DTEND;TZID=Europe/Vienna:20270311T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dab91ff5e68a7cd7dfe4@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270313T080000
+DTEND;TZID=Europe/Vienna:20270313T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:92cb813c7614d94f23b7@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:830d4015310b89e54735@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270315T170000
+DTEND;TZID=Europe/Vienna:20270315T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cae3dd07e22d30d5618e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270318T143000
+DTEND;TZID=Europe/Vienna:20270318T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ae66698117dc0e60378@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung Bauhof Winzendorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1b335dc0aa028427ac0@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung FF Haus Muthmannsdorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung FF Haus Muthmannsdorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:211e5a8bf86b8f733356@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270322T170000
+DTEND;TZID=Europe/Vienna:20270322T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ba6b2032839c255261c@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:986ed280b2514005b327@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270325T143000
+DTEND;TZID=Europe/Vienna:20270325T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e0e5199dbe505739130@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270401T143000
+DTEND;TZID=Europe/Vienna:20270401T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:428b83da5db8b10afe19@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270405T170000
+DTEND;TZID=Europe/Vienna:20270405T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8b74d2225bdeab0e4f40@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4086bba4f7048c8ac945@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270408T143000
+DTEND;TZID=Europe/Vienna:20270408T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:189ddc9f36068783efcf@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270410T080000
+DTEND;TZID=Europe/Vienna:20270410T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de896e7f1e462914a3cc@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:99b027a87b61da613f9b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270412T170000
+DTEND;TZID=Europe/Vienna:20270412T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71c7c6b7348beb7d6ac5@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d70daebc9ef3ad2efa6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270415T143000
+DTEND;TZID=Europe/Vienna:20270415T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4848a074d01e9f2f1d5@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270419T170000
+DTEND;TZID=Europe/Vienna:20270419T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c49e76a893d3657cb66@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b252c204966d470e38cb@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f161c278c9ce80eb2d2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270422T143000
+DTEND;TZID=Europe/Vienna:20270422T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cb1ee8cb4be96d431915@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270426T170000
+DTEND;TZID=Europe/Vienna:20270426T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a147f13781a8c36a31f4@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270429T143000
+DTEND;TZID=Europe/Vienna:20270429T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4629c66bb67d22991c4@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270503T170000
+DTEND;TZID=Europe/Vienna:20270503T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60345d61589ca60d5f26@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:803e5b802ef739ea97b8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270508T080000
+DTEND;TZID=Europe/Vienna:20270508T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f890362ce0423d561631@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:344985d9dcd6f573ec17@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270510T170000
+DTEND;TZID=Europe/Vienna:20270510T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1136c3a917d7c46159a0@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270513T143000
+DTEND;TZID=Europe/Vienna:20270513T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d11b99811e719d31d0f4@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbd19ae834b7e2252159@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270520T143000
+DTEND;TZID=Europe/Vienna:20270520T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3af63e35b96a2c054a6a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44bb0757e3bd7102014c@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270524T170000
+DTEND;TZID=Europe/Vienna:20270524T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d89d5879136f450d56f@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270531T170000
+DTEND;TZID=Europe/Vienna:20270531T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e029f9cd8dfebd029a6b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:067e4643ca245d48ac87@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fdb6dac5c134bc21b8a3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270603T143000
+DTEND;TZID=Europe/Vienna:20270603T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3901dd92ca73fc4fb9a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0178ec338def9c3e822@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270607T170000
+DTEND;TZID=Europe/Vienna:20270607T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b63386b1e13a8574b10@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270610T143000
+DTEND;TZID=Europe/Vienna:20270610T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4659238b741a4111b153@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270612T080000
+DTEND;TZID=Europe/Vienna:20270612T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6572174d24e358929e8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270614T170000
+DTEND;TZID=Europe/Vienna:20270614T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f64f91a2320499fcb8b8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee2b227c9a572c202e31@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270617T143000
+DTEND;TZID=Europe/Vienna:20270617T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03a9681645fecd367b91@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270621T170000
+DTEND;TZID=Europe/Vienna:20270621T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:35872d7e2b3d38ec3606@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf81a3e81723ef1eff0d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270624T143000
+DTEND;TZID=Europe/Vienna:20270624T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69fcd067962cdbdda6ea@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270628T170000
+DTEND;TZID=Europe/Vienna:20270628T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3e604faa357b3efa2ca2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1135ee3b2d0347c63395@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270701T143000
+DTEND;TZID=Europe/Vienna:20270701T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e44ff8790fc8d8835112@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9965d2d1195f932fec88@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270705T170000
+DTEND;TZID=Europe/Vienna:20270705T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa822df5bde2d8e90a06@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270708T143000
+DTEND;TZID=Europe/Vienna:20270708T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7d27bd2bbcda09da60d4@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270710T080000
+DTEND;TZID=Europe/Vienna:20270710T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c00db4fe6a9708ecd16e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270712T170000
+DTEND;TZID=Europe/Vienna:20270712T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21d67e46a9a7df7de7c6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e4c95160bc0ed904749@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45977a4d97ba8dd15ee8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270715T143000
+DTEND;TZID=Europe/Vienna:20270715T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aafcf94cec90ea1e9d14@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270719T170000
+DTEND;TZID=Europe/Vienna:20270719T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9fa7993c9d7ac74df0d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270722T143000
+DTEND;TZID=Europe/Vienna:20270722T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58fb485913a5d3131f40@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270726T170000
+DTEND;TZID=Europe/Vienna:20270726T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:72aa6ccdcb33ea07909d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8fba69c9d28f399c30c8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fe295a41248728b24e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270729T143000
+DTEND;TZID=Europe/Vienna:20270729T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6b4b7eb8d7e3c19a7c@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f55ad175b3a145af79@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270802T170000
+DTEND;TZID=Europe/Vienna:20270802T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f57eaee25d9bbbdd9e2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270805T143000
+DTEND;TZID=Europe/Vienna:20270805T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8f219f90e153d8bd869b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270807T080000
+DTEND;TZID=Europe/Vienna:20270807T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5de466aa9ebff7ed7593@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270809T170000
+DTEND;TZID=Europe/Vienna:20270809T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:042c8e5b43f997b53570@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86863b6d4f7135ba71d8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270812T143000
+DTEND;TZID=Europe/Vienna:20270812T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8ed2d4a22eccd4becbad@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270816T170000
+DTEND;TZID=Europe/Vienna:20270816T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a25e0fcd5da559cb6af1@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270819T143000
+DTEND;TZID=Europe/Vienna:20270819T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1caebca24d970778f847@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270823T170000
+DTEND;TZID=Europe/Vienna:20270823T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:388629bc4ede71da5a68@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f91ae31f85cdb4bba830@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9733fb40b4d33c33211f@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270826T143000
+DTEND;TZID=Europe/Vienna:20270826T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2319aafab5cc249c3e61@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7759868ead9cfede0510@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270830T170000
+DTEND;TZID=Europe/Vienna:20270830T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5451d58a167bf2ec2416@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a8d92d8de51e34cf2db8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270902T143000
+DTEND;TZID=Europe/Vienna:20270902T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a56a462950f6f795c17@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270906T170000
+DTEND;TZID=Europe/Vienna:20270906T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecf27908375f46fa10a6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98b23f56aad229160570@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270909T143000
+DTEND;TZID=Europe/Vienna:20270909T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec5fbb34572c69d193c8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270911T080000
+DTEND;TZID=Europe/Vienna:20270911T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b05e8a5afe771aec4709@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270913T170000
+DTEND;TZID=Europe/Vienna:20270913T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3f7f38d72d50f142ea6d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270916T143000
+DTEND;TZID=Europe/Vienna:20270916T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:16c15d058ccd82c8cefb@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270920T170000
+DTEND;TZID=Europe/Vienna:20270920T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08f6447267165355e106@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:090bc6613db298352e60@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270923T143000
+DTEND;TZID=Europe/Vienna:20270923T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d29dcc1551ea3b88f4f9@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a7fa8332fb2bff9d0158@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270927T170000
+DTEND;TZID=Europe/Vienna:20270927T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba696a1c1a8fad843539@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270930T143000
+DTEND;TZID=Europe/Vienna:20270930T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:68ddc0383f9ceb8f5170@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271004T170000
+DTEND;TZID=Europe/Vienna:20271004T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:166c25d1c42d4b9e02e5@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e6446ff22a9bdd17370e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2807667e87c3d5c0a1ca@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8ac651f767dcddbdb139@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271007T143000
+DTEND;TZID=Europe/Vienna:20271007T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37c285885afed76310df@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271009T080000
+DTEND;TZID=Europe/Vienna:20271009T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3174d2c0c658b206540@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271011T170000
+DTEND;TZID=Europe/Vienna:20271011T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b18e4cac4e322de87c0c@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271014T143000
+DTEND;TZID=Europe/Vienna:20271014T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:13ca89bc92820f62d5f1@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung Bauhof Winzendorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:778900a8f5a8982f8648@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung FF Haus Muthmannsdorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung FF Haus Muthmannsdorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8c2b8cc46a9b77aaeac@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271018T170000
+DTEND;TZID=Europe/Vienna:20271018T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:57453be4670964bb39d3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:57b0877dcf29499a5039@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271021T143000
+DTEND;TZID=Europe/Vienna:20271021T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25023580c13a2fb32cd2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f370771ddc3c70529ce6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271025T170000
+DTEND;TZID=Europe/Vienna:20271025T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffeecff314dc511433ed@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271028T143000
+DTEND;TZID=Europe/Vienna:20271028T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c145ba12b0c375460cdb@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aef64d315f1d3d2390cf@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271104T143000
+DTEND;TZID=Europe/Vienna:20271104T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2d6230aff9ea431e5cdc@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271108T170000
+DTEND;TZID=Europe/Vienna:20271108T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8108ce5a48fef027ca7b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5da88d8b27c5d962c55@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271111T143000
+DTEND;TZID=Europe/Vienna:20271111T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:835718c968cb8937f2d6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271113T080000
+DTEND;TZID=Europe/Vienna:20271113T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:54143f31954849694074@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271115T170000
+DTEND;TZID=Europe/Vienna:20271115T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b6ee1a8cd3e366dfc993@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21ef7b9a9dcc2ef9dca6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c60670166080ee525a2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271118T143000
+DTEND;TZID=Europe/Vienna:20271118T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:414abe24141fca9afedf@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5b90cf16803c4005a473@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58b9fd7fc55700f90b2c@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8ba267733c52af992db3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4ef16e56c74abeba984@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a20bf253b07f2482360f@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9ea9cfaa1cb0496b78de@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

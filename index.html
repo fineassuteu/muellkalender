@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Müllabfuhrtermine 2027</title>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#1d2420;--muted:#5d6862;--line:#dfe4df;--accent:#2f7d4f;--accent-ink:#fff;--soft:#e8f3ec}
+@media (prefers-color-scheme:dark){:root{--bg:#141815;--card:#1d221f;--ink:#e9eee9;--muted:#a4b0a8;--line:#2f3732;--accent:#5bbd83;--accent-ink:#0d1a12;--soft:#1f2e25}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 24px}
+.howto{background:var(--soft);border-radius:12px;padding:14px 18px;margin-bottom:28px}
+.howto b{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.rayon{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.rayon h2{margin:0 0 4px;font-size:1.25rem}
+.rayon p.inc{margin:0 0 16px;color:var(--muted);font-size:.9rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.qr{text-align:center}
+.qr img{width:100%;max-width:180px;background:#fff;border-radius:8px;padding:4px}
+.qr h3{margin:6px 0 4px;font-size:1rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:7px 12px;border-radius:8px;font-size:.88rem;margin-top:4px}
+.android{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.android h2{margin-top:0}
+.android ol{padding-left:1.2em}
+.android li{margin:6px 0}
+.android .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+code{word-break:break-all;font-size:.85rem;background:var(--soft);padding:1px 5px;border-radius:4px}
+footer{margin-top:36px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:16px}
+footer strong{color:var(--ink)}
+@media print{body{background:#fff;color:#000}.btn,.android .links{display:none}.rayon,.android{break-inside:avoid;border-color:#bbb}}
+</style>
+</head>
+<body>
+<main>
+<h1>Müllabfuhrtermine 2027</h1>
+<p class="sub">Winzendorf-Muthmannsdorf · Kalender zum Abonnieren · mit Erinnerung am Vorabend um 18:00 Uhr</p>
+
+<div class="howto">Wählen Sie den Kalender für <b>Ihren Restmüll-Rayon</b> und scannen Sie den QR-Code mit der Handy-Kamera.
+Beide Kalender enthalten außerdem Biomüll, Altpapier, Gelber Sack, Sperrmüll, Strauchschnitt und Problemstoffe.
+Wenn die Gemeinde Termine ändert oder neue einträgt, wird Ihr Kalender automatisch aktualisiert.</div>
+
+<div class="grid">
+  <section class="rayon">
+    <h2>Restmüll Rayon 1</h2>
+    <p class="inc">Müllabfuhrtermine 2027 (Restmüll 1)</p>
+    <div class="pair">
+      <div class="qr"><img src="qr/restmuell1-iphone.svg" alt="QR-Code iPhone, Rayon 1"><h3>iPhone / Mac</h3>
+        <a class="btn" href="webcal://fineassuteu.github.io/muellkalender/restmuell1-iphone.ics">Abonnieren</a></div>
+      <div class="qr"><img src="qr/restmuell1-android.svg" alt="QR-Code Android, Rayon 1"><h3>Android</h3>
+        <a class="btn" href="#android1">Anleitung</a></div>
+    </div>
+  </section>
+  <section class="rayon">
+    <h2>Restmüll Rayon 2</h2>
+    <p class="inc">Müllabfuhrtermine 2027 (Restmüll 2)</p>
+    <div class="pair">
+      <div class="qr"><img src="qr/restmuell2-iphone.svg" alt="QR-Code iPhone, Rayon 2"><h3>iPhone / Mac</h3>
+        <a class="btn" href="webcal://fineassuteu.github.io/muellkalender/restmuell2-iphone.ics">Abonnieren</a></div>
+      <div class="qr"><img src="qr/restmuell2-android.svg" alt="QR-Code Android, Rayon 2"><h3>Android</h3>
+        <a class="btn" href="#android2">Anleitung</a></div>
+    </div>
+  </section>
+</div>
+
+<section class="android" id="android">
+  <h2>Android: so funktioniert es</h2>
+  <p>Google Kalender übernimmt bei abonnierten Kalendern keine Erinnerungen. Mit der kostenlosen App <strong>ICSx⁵</strong> kommt die Erinnerung am Vorabend um 18:00 Uhr zuverlässig.</p>
+  <ol>
+    <li>App <strong>ICSx⁵</strong> installieren (Google Play oder F-Droid).</li>
+    <li>Unten auf „Rayon 1 abonnieren“ bzw. „Rayon 2 abonnieren“ tippen und mit ICSx⁵ öffnen. Oder in ICSx⁵ auf <b>+</b> tippen und die Adresse einfügen.</li>
+    <li>Im Abonnement <b>„Alarme ignorieren“ AUS</b> lassen und auf <b>Abonnieren</b> tippen.</li>
+    <li>Der Kalender erscheint dann im Google Kalender bzw. im Kalender des Handys.</li>
+  </ol>
+  <div class="links">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=at.bitfire.icsdroid">ICSx⁵ bei Google Play</a>
+  </div>
+  <p id="android1"><strong>Rayon 1:</strong> <a class="btn" href="webcal://fineassuteu.github.io/muellkalender/restmuell1-android.ics">Rayon 1 abonnieren</a><br><code>https://fineassuteu.github.io/muellkalender/restmuell1-android.ics</code></p>
+  <p id="android2"><strong>Rayon 2:</strong> <a class="btn" href="webcal://fineassuteu.github.io/muellkalender/restmuell2-android.ics">Rayon 2 abonnieren</a><br><code>https://fineassuteu.github.io/muellkalender/restmuell2-android.ics</code></p>
+</section>
+
+<footer>
+  Dieser Kalender wurde von <strong>Ing. Fineas Suteu</strong> erstellt. Bei Problemen kontaktieren Sie mich bitte direkt:
+  <strong>Ing. Fineas Suteu, Tel. <a href="tel:+436765417290">0676 541 7290</a></strong>.<br>
+  Quelle: Müllkalender der Marktgemeinde Winzendorf-Muthmannsdorf (Stand 30.11.2026). Angaben ohne Gewähr.
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,2652 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ing. Fineas Suteu//Muellabfuhrtermine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Müllabfuhrtermine 2027 (Restmüll 1)
+NAME:Müllabfuhrtermine 2027 (Restmüll 1)
+X-WR-CALDESC:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Prob
+ lemen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 54
+ 1 7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktioni
+ ert\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵
+  (nicht direkt in Google Kalender importieren).\n\nQuelle: Müllkalender d
+ er Marktgemeinde Winzendorf-Muthmannsdorf (Stand 30.11.2026). Angaben ohne
+  Gewähr.
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).\n\nQuelle: Müllkalender de
+ r Marktgemeinde Winzendorf-Muthmannsdorf (Stand 30.11.2026). Angaben ohne 
+ Gewähr.
+X-WR-TIMEZONE:Europe/Vienna
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0bc6ed355f9a1d81830@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:300af09869ba1ee4f75d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4e517291408429cc0f2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86953b420a268becfd90@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f84175fafb6255e32d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38ebf2ec3707c688ff73@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fcae76be50e5230b0de0@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c229b27c31543a786979@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9bca4b004bb8cc081646@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b1be1efd0008af208f3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8908c6776fcc195d8c30@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c177d6c4f2db8019c8e3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:be3df0410bf413839be8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3be52ed940e793eb93a0@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6886617807a1f3f6a438@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270308T170000
+DTEND;TZID=Europe/Vienna:20270308T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:09dec212157148b637f0@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd5aa7ce89e6b72a2f89@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2f5e0dc3724c5f35faea@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f69d20e0c98478844a2d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270311T143000
+DTEND;TZID=Europe/Vienna:20270311T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f171f84dd8074e8ce91@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270313T080000
+DTEND;TZID=Europe/Vienna:20270313T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85a056381ee73b608832@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270315T170000
+DTEND;TZID=Europe/Vienna:20270315T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e428a27a883857e51255@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270318T143000
+DTEND;TZID=Europe/Vienna:20270318T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:09ff759e4275ad6a37cf@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung Bauhof Winzendorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b67d161698f84fc74122@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung FF Haus Muthmannsdorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung FF Haus Muthmannsdorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ef1d36cca27f2e72d392@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270322T170000
+DTEND;TZID=Europe/Vienna:20270322T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6aed6eedbfffd58ec82d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:195fa70c7a7422eedbc9@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270325T143000
+DTEND;TZID=Europe/Vienna:20270325T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:517690344a184f6bb7e3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:443f2fbae4c51c221c85@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270401T143000
+DTEND;TZID=Europe/Vienna:20270401T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66567e64d411cf47b85f@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270405T170000
+DTEND;TZID=Europe/Vienna:20270405T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f9752b8f4534e2a2cf3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:06fb9711069a66c758f2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270408T143000
+DTEND;TZID=Europe/Vienna:20270408T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:247a45c91fda0d0b44b3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270410T080000
+DTEND;TZID=Europe/Vienna:20270410T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6db5eab838419e24fe49@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270412T170000
+DTEND;TZID=Europe/Vienna:20270412T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ef2fcc32a132c5ecc5b2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:788dd443b78d9ee8b119@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270415T143000
+DTEND;TZID=Europe/Vienna:20270415T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc4351e46a75d84a33d3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270419T170000
+DTEND;TZID=Europe/Vienna:20270419T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d01bb41b709b086a616e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe278280f8d914f4e8fe@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8f095ce472a7bf8d4ee@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270422T143000
+DTEND;TZID=Europe/Vienna:20270422T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf3130460c6cf5275a5@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d829ddc20686e2152d27@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270426T170000
+DTEND;TZID=Europe/Vienna:20270426T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:923c7c4ebb454fb872e7@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270429T143000
+DTEND;TZID=Europe/Vienna:20270429T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9d38ecabaa3f78d8afc@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270503T170000
+DTEND;TZID=Europe/Vienna:20270503T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1ab6ae2596fda02425fe@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1be8d0f2fce9e5c8ed84@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270508T080000
+DTEND;TZID=Europe/Vienna:20270508T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:932df062397d7395a673@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270510T170000
+DTEND;TZID=Europe/Vienna:20270510T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46da5db4948e53b1e240@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270513T143000
+DTEND;TZID=Europe/Vienna:20270513T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4633af5a971f3d0fb31b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01a86cd3f2b4de6d2e0c@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270520T143000
+DTEND;TZID=Europe/Vienna:20270520T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:951887f50563e089501b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d8243a9f863c3b526a3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:130434324a745e0d6b31@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270524T170000
+DTEND;TZID=Europe/Vienna:20270524T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cac96b8e575f70d1d79e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270531T170000
+DTEND;TZID=Europe/Vienna:20270531T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8fe8522d6eb054393191@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60e5fdd90d933113826e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6703803a326e48195b36@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270603T143000
+DTEND;TZID=Europe/Vienna:20270603T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:623752cc6eaccd0872a5@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270607T170000
+DTEND;TZID=Europe/Vienna:20270607T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:670e051453f46d3704ab@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270610T143000
+DTEND;TZID=Europe/Vienna:20270610T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:677899e6c16592350ab8@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270612T080000
+DTEND;TZID=Europe/Vienna:20270612T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:546ee2ae7c9750751db3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270614T170000
+DTEND;TZID=Europe/Vienna:20270614T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbbe18f40f0ae323b0f@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0d52eb48279ef3b40028@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270617T143000
+DTEND;TZID=Europe/Vienna:20270617T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83b8d9765fb75299a3e9@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd3f94d793465c058967@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270621T170000
+DTEND;TZID=Europe/Vienna:20270621T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5323168c2da37b95f88e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2239f6453468ce8b4655@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270624T143000
+DTEND;TZID=Europe/Vienna:20270624T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e17b16d992d579cae70a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270628T170000
+DTEND;TZID=Europe/Vienna:20270628T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dbb3bae0c5c220ab2cc7@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31866f3acbbbd1ee3969@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270701T143000
+DTEND;TZID=Europe/Vienna:20270701T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a63c64aea88b3993cbfc@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270705T170000
+DTEND;TZID=Europe/Vienna:20270705T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc92797b103c7c93abe0@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270708T143000
+DTEND;TZID=Europe/Vienna:20270708T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7509c0b2dfbbbdca6b4@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270710T080000
+DTEND;TZID=Europe/Vienna:20270710T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e83f878b6499caae438@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270712T170000
+DTEND;TZID=Europe/Vienna:20270712T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c90a907d2ff2be6b177@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b14d5f5d13b5cb6e9a2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4025a35e41889517914f@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270715T143000
+DTEND;TZID=Europe/Vienna:20270715T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71238d990df68215d6fb@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21a085e6862032e79ca0@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270719T170000
+DTEND;TZID=Europe/Vienna:20270719T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b76686fafbffccfe3276@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270722T143000
+DTEND;TZID=Europe/Vienna:20270722T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec1f4d1b51bcbf0d8777@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270726T170000
+DTEND;TZID=Europe/Vienna:20270726T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4696eab6ade523876a7@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f84b33e72720891d475b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:799bbe3394702c9c8a64@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270729T143000
+DTEND;TZID=Europe/Vienna:20270729T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5cfed56824e518ec72b4@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270802T170000
+DTEND;TZID=Europe/Vienna:20270802T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:91fd79d4e76bb8a895be@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270805T143000
+DTEND;TZID=Europe/Vienna:20270805T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b8eb59ce0f8c5d4bc43@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270807T080000
+DTEND;TZID=Europe/Vienna:20270807T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c63ec375a96a1fc7ada@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270809T170000
+DTEND;TZID=Europe/Vienna:20270809T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5cdb8dfc16fe8b30e065@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc219c811165ca47bfce@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270812T143000
+DTEND;TZID=Europe/Vienna:20270812T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20737eee4e31fb3a3bad@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d7141f44e8cf90b523cd@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270816T170000
+DTEND;TZID=Europe/Vienna:20270816T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:188abe8c01cbb364cc03@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270819T143000
+DTEND;TZID=Europe/Vienna:20270819T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:14f317235cbcdb18173e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270823T170000
+DTEND;TZID=Europe/Vienna:20270823T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a02d72e7e39a1f808c1@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f020fb0fddd8d7d0aed6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc7f675225b04530ca9f@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270826T143000
+DTEND;TZID=Europe/Vienna:20270826T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b4a7bedba687144bdf4a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270830T170000
+DTEND;TZID=Europe/Vienna:20270830T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:568689d6462093eb60f6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9007a56302e1ed92518a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270902T143000
+DTEND;TZID=Europe/Vienna:20270902T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:089a5c67398d9a3deeec@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270906T170000
+DTEND;TZID=Europe/Vienna:20270906T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d2c64b6af700658f6fa2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f882681f1a37e9d324@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270909T143000
+DTEND;TZID=Europe/Vienna:20270909T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:369a7f0c41089fd38aa7@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270911T080000
+DTEND;TZID=Europe/Vienna:20270911T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7e33453f7e0832c1ca@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a3c7be588311491e0c1@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270913T170000
+DTEND;TZID=Europe/Vienna:20270913T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a7bc638eded8f1cdc562@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270916T143000
+DTEND;TZID=Europe/Vienna:20270916T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:16ad2e15fa7e47b98734@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270920T170000
+DTEND;TZID=Europe/Vienna:20270920T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:815e6912dc8f96327801@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ded604ea64f9dc3de73@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270923T143000
+DTEND;TZID=Europe/Vienna:20270923T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e327dd835f8394e180b2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270927T170000
+DTEND;TZID=Europe/Vienna:20270927T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d4db2f2ab44945fa868@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20270930T143000
+DTEND;TZID=Europe/Vienna:20270930T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5cc75529541eccc401f7@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271004T170000
+DTEND;TZID=Europe/Vienna:20271004T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:26a5045901f3d4eb142e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45efea5710a0f21f9773@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9dc43584f6328c033c1a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a1993ec2e0d54d22d84@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271007T143000
+DTEND;TZID=Europe/Vienna:20271007T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f5941d57a39664010065@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271009T080000
+DTEND;TZID=Europe/Vienna:20271009T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:28eb7dbab0f8fe796cb2@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d9416b62a5871d15cc5e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271011T170000
+DTEND;TZID=Europe/Vienna:20271011T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bd248963820df47eda@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271014T143000
+DTEND;TZID=Europe/Vienna:20271014T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9afa4f409f7fe12d9859@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung Bauhof Winzendorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf14842803490e25b0bb@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Problemstoffsammlung FF Haus Muthmannsdorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Problemstoffsammlung FF Haus Muthmannsdorf
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:be7658e9f82a1f085ef3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271018T170000
+DTEND;TZID=Europe/Vienna:20271018T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4cbd4bf6153bfd3e4ef3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:59e00d21cc2097ebdd42@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271021T143000
+DTEND;TZID=Europe/Vienna:20271021T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:70b036253fa7796b683b@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271025T170000
+DTEND;TZID=Europe/Vienna:20271025T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebb13a0225dae9b91154@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271028T143000
+DTEND;TZID=Europe/Vienna:20271028T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5b66b3e8f953c07ad434@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d698fb4f80bdeb033b9@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271104T143000
+DTEND;TZID=Europe/Vienna:20271104T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b4de996e1ad4399c33f6@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:139f293c4f97f61efeaf@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271108T170000
+DTEND;TZID=Europe/Vienna:20271108T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e2346359e3b6c334adeb@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:557133e8fdc9d14e36a3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271111T143000
+DTEND;TZID=Europe/Vienna:20271111T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b2ff0a55b379f303619a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271113T080000
+DTEND;TZID=Europe/Vienna:20271113T113000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Sperrmüllsammlung\, Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7e9819e1553b2eac895a@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271115T170000
+DTEND;TZID=Europe/Vienna:20271115T180000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT23H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:971d95a7db419174d3b9@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ceb9a8f0b360c72b943e@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8f35aecd865726b6cb@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Strauchschnitt/ Bauhof Winzendorf
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;TZID=Europe/Vienna:20271118T143000
+DTEND;TZID=Europe/Vienna:20271118T150000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Strauchschnitt/ Bauhof Winzendorf
+TRIGGER:-PT20H30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69bbe3e904fc757924e3@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c275a4edaac99d35e936@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Restmüll Rayon 1
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Restmüll Rayon 1
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9aa9b12dfeb98d6a585d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Altpapier
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Altpapier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:455ba653ab557329c832@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:df0f4cfb49becc24ddb9@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Biomüll Rayon 1 und 2
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Biomüll Rayon 1 und 2
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a8cd46ce06ea5967cf7d@muellabfuhrtermine
+DTSTAMP:20261130T171630Z
+SUMMARY:Gelber Sack
+DESCRIPTION:Dieser Kalender wurde von Ing. Fineas Suteu erstellt. Bei Probl
+ emen kontaktieren Sie mich bitte direkt: Ing. Fineas Suteu\, Tel. 0676 541
+  7290\n\nAndroid: Damit die Erinnerung am Vorabend um 18:00 Uhr funktionie
+ rt\, abonnieren Sie diesen Kalender bitte mit der kostenlosen App ICSx⁵ 
+ (nicht direkt in Google Kalender importieren).
+TRANSP:TRANSPARENT
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Gelber Sack
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
