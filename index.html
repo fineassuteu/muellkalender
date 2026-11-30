@@ -17,7 +17,9 @@ h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 4px;letter-spacing:-.01em}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .rayon{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
 .rayon h2{margin:0 0 4px;font-size:1.25rem}
-.rayon p.inc{margin:0 0 16px;color:var(--muted);font-size:.9rem}
+.rayon p.inc{margin:0 0 10px;color:var(--muted);font-size:.9rem}
+.rayon p.str{margin:0 0 16px;font-size:.88rem;line-height:1.45;background:var(--soft);border-radius:8px;padding:8px 10px}
+.rayon p.str b{color:var(--accent)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .qr{text-align:center}
 .qr img{width:100%;max-width:180px;background:#fff;border-radius:8px;padding:4px}
@@ -39,7 +41,7 @@ footer strong{color:var(--ink)}
 <h1>Müllabfuhrtermine 2027</h1>
 <p class="sub">Winzendorf-Muthmannsdorf · Kalender zum Abonnieren · mit Erinnerung am Vorabend um 18:00 Uhr</p>
 
-<div class="howto">Wählen Sie den Kalender für <b>Ihren Restmüll-Rayon</b> und scannen Sie den QR-Code mit der Handy-Kamera.
+<div class="howto">Wählen Sie den Kalender für <b>Ihren Restmüll-Rayon</b> (welche Straße zu welchem Rayon gehört, steht bei jedem Kalender) und scannen Sie den QR-Code mit der Handy-Kamera.
 Beide Kalender enthalten außerdem Biomüll, Altpapier, Gelber Sack, Sperrmüll, Strauchschnitt und Problemstoffe.
 Wenn die Gemeinde Termine ändert oder neue einträgt, wird Ihr Kalender automatisch aktualisiert.</div>
 
@@ -47,6 +49,7 @@ Wenn die Gemeinde Termine ändert oder neue einträgt, wird Ihr Kalender automat
   <section class="rayon">
     <h2>Restmüll Rayon 1</h2>
     <p class="inc">Müllabfuhrtermine 2027 Wi-Mu (Restmüll 1)</p>
+    <p class="str"><b>Für:</b> KG Winzendorf: Bahnhofplatz, Eduard-Herzog-Straße, Engelsbergweg, Frauenbachgasse, Gartenweg, Hauptstraße, Johann-Geiger-Gasse, Kalkmetzen, Kirchengasse, Kurze Gasse, Mathildensteig, Neue Siedlung, Obere Ried, Römerweg, Rosengasse, Saubersdorferstraße, Sulzäckerstraße, Waldweg, Weikersdorferstraße, Wiener Neustädter Straße, Winzerstraße, Winzerweg, Zur Waldandacht</p>
     <div class="pair">
       <div class="qr"><img src="qr/restmuell1-iphone.svg" alt="QR-Code iPhone, Rayon 1"><h3>iPhone / Mac</h3>
         <a class="btn" href="webcal://fineassuteu.github.io/muellkalender/restmuell1-iphone.ics">Abonnieren</a></div>
@@ -57,6 +60,7 @@ Wenn die Gemeinde Termine ändert oder neue einträgt, wird Ihr Kalender automat
   <section class="rayon">
     <h2>Restmüll Rayon 2</h2>
     <p class="inc">Müllabfuhrtermine 2027 Wi-Mu (Restmüll 2)</p>
+    <p class="str"><b>Für:</b> KG Winzendorf: Bachgasse, Curti-Siedlung, Kindergartenstraße, Schafflersiedlung, Siedlerstraße, Volksheimstraße – sowie ganz KG Muthmannsdorf samt Emmerberg und Rotte Felbring</p>
     <div class="pair">
       <div class="qr"><img src="qr/restmuell2-iphone.svg" alt="QR-Code iPhone, Rayon 2"><h3>iPhone / Mac</h3>
         <a class="btn" href="webcal://fineassuteu.github.io/muellkalender/restmuell2-iphone.ics">Abonnieren</a></div>
